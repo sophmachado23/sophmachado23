@@ -505,7 +505,7 @@ const events = {
   "2026-12-30": { tag:"📍", label:"Bairro Gótico", type:"outing" },
   "2026-12-31": { tag:"🥂", label:"Ano Novo", type:"holiday", roteiro:"d1231" },
 
-  "2027-01-02": { tag:"🚆", label:"Girona", type:"trip" },
+  "2027-01-02": { tag:"🚆", label:"Girona", type:"trip", roteiro:"girona" },
   "2027-01-03": { tag:"📍", label:"Praia + Maremagnum", type:"outing", roteiro:"d0103" },
   "2027-01-05": { tag:"👑", label:"Cavalcada de Reis", type:"holiday" },
   "2027-01-06": { tag:"👑", label:"Día de Reyes", type:"holiday", roteiro:"d0106" },
@@ -548,7 +548,6 @@ const roteiros = {
     date: "22 de dezembro · terça",
     html: `<ul class="roteiro-list">
       <li>Noite — Passeio na feirinha de Barceloneta</li>
-      <li>Roda gigante</li>
     </ul>`
   },
   "d1225": {
@@ -600,6 +599,19 @@ const roteiros = {
       <li>Westfield Glòries</li>
       <li>Jantar de Ano Novo</li>
     </ul>`
+  },
+  "girona": {
+    title: "Dia em Girona",
+    date: "02 de janeiro · sábado",
+    html: `<ul class="roteiro-list">
+      <li>09h00 — Trem saindo de Sants</li>
+      <li>10h00 — Café da manhã no centro</li>
+      <li>10h45 — Caminhada pela beira do rio Onyar, passando pela Pont de les Peixateries para ver as casas coloridas</li>
+      <li>11h30 — Barri Vell sem pressa: o Call (bairro judeu), a escadaria da Catedral e as ruazinhas em volta</li>
+      <li>13h30 — Almoço com reserva</li>
+      <li>15h00 — Mercat de Natal na Plaça de la Independència, com lojinhas e um chocolate quente</li>
+    </ul>
+    <div class="note">Provar xuixo, o doce típico de Girona. O melhor do mundo é da pastelaria Tornés.</div>`
   },
   "d0103": {
     title: "Praia, porto e Maremagnum",
