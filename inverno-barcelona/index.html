@@ -516,8 +516,8 @@ const events = {
   "2027-01-16": { tag:"🚆", label:"Sitges", type:"trip" },
   "2027-01-22": { tag:"🇮🇹", label:"Florença", type:"travel", roteiro:"floren1" },
   "2027-01-23": { tag:"🇮🇹🎂", label:"Florença — aniversário", type:"birthday", roteiro:"floren2" },
-  "2027-01-24": { tag:"🇮🇹", label:"Florença", type:"travel", roteiro:"floren3" },
-  "2027-01-25": { tag:"🇮🇹", label:"Florença", type:"travel" },
+  "2027-01-24": { tag:"🚆", label:"Bolonha", type:"trip", roteiro:"bolonha" },
+  "2027-01-25": { tag:"🇮🇹", label:"Florença", type:"travel", roteiro:"floren3" },
   "2027-01-27": { tag:"✈️", label:"Volta ao Brasil", type:"travel" },
 };
 
@@ -680,7 +680,7 @@ const roteiros = {
     date: "22 de janeiro · sexta",
     html: `<ul class="roteiro-list">
       <li>09h15 — Chegada em Florença</li>
-      <li>10h15 — Chegada ao St. James e deixar as malas</li>
+      <li>10h15 — Chegada ao hotel e deixar as malas</li>
       <li>10h45 — Café no Vecchio Forno</li>
       <li>11h30 — Ir para a região do Duomo</li>
       <li>12h00 — Subida à Cúpula de Brunelleschi</li>
@@ -708,29 +708,44 @@ const roteiros = {
       <li>15h30 — Visitar a Signum Florence</li>
       <li>16h00 — Tomar affogato na Vivoli</li>
       <li>17h00 — Piazzale Michelangelo, somente se o tempo estiver bom, para ver o pôr do sol</li>
-      <li>18h00 — Voltar para o hotel</li>
-      <li>19h30 — Tomar banho e se arrumar</li>
+      <li>18h00 — Voltar para o hotel, tomar banho e se arrumar</li>
       <li>20h00 — Jantar de aniversário na Trattoria Zà Zà</li>
     </ul>
     <div class="note">Dia leve e especial — sem Duomo ou Cupola hoje.</div>`
   },
+  "bolonha": {
+    title: "Bate-volta a Bolonha",
+    date: "24 de janeiro · domingo",
+    html: `<ul class="roteiro-list">
+      <li>08h30 — Café da manhã</li>
+      <li>09h30 — Trem saindo de Florença</li>
+      <li>10h30 — Chegada e caminhada pela Via Indipendenza até a Piazza Maggiore</li>
+      <li>11h00 — Piazza Maggiore, Basílica de San Petronio e Fonte de Netuno</li>
+      <li>Quadrilatero, as ruelas de mercado, e as Due Torri vistas de fora</li>
+      <li>12h30 — Almoço na Osteria dell'Orsa</li>
+      <li>14h00 — Santo Stefano, as “Sete Igrejas”, passeando pelos pórticos</li>
+      <li>Finestrella di Via Piella</li>
+      <li>15h30 — Café ou gelato</li>
+      <li>16h00 — Voltar ao hotel</li>
+    </ul>`
+  },
   "floren3": {
     title: "Último dia em Florença",
-    date: "24 de janeiro · domingo",
+    date: "25 de janeiro · segunda",
     html: `<ul class="roteiro-list">
       <li>08h30 — Café da manhã</li>
       <li>09h30 — Check-out e deixar as malas no hotel</li>
       <li>10h00 — San Lorenzo</li>
-      <li>10h30 — Mercado Central</li>
-      <li>11h30 — Lojinhas / compras</li>
-      <li>12h30 — Almoço no mercado central</li>
+      <li>10h30 — Lojinhas / compras</li>
+      <li>11h30 — Mercado Central</li>
+      <li>12h30 — Almoço no Mercado Central</li>
       <li>14h00 — Último passeio pelo centro</li>
       <li>14h30 — Piazza della Repubblica + Via de' Tornabuoni</li>
-      <li>15h30 — l' Girone De' Ghiotti ou algum café</li>
-      <li>16h00 — Voltar ao St. James</li>
+      <li>15h30 — I' Girone De' Ghiotti ou algum café</li>
+      <li>16h00 — Voltar ao hotel</li>
       <li>16h15 — Pegar as malas</li>
       <li>16h30/16h45 — Sair para o aeroporto</li>
-      <li>21h00 — ✈️ voo de volta</li>
+      <li>21h00 — ✈️ Voo de volta</li>
     </ul>`
   }
 };
