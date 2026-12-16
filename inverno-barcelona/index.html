@@ -178,6 +178,8 @@
   .day-cell.holiday .tag{ background: var(--pine); color:#fff; }
   .day-cell.trip{ background: rgba(184,134,63,0.16); border-color: var(--gold); }
   .day-cell.trip .tag{ background: var(--gold); color:#fff; }
+  .day-cell.outing{ background: rgba(214,163,168,0.18); border-color: var(--dustyrose); }
+  .day-cell.outing .tag{ background: var(--coffee); color:#fff; }
   .day-cell.birthday{ background: linear-gradient(135deg, rgba(184,134,63,0.22), rgba(124,46,56,0.14)); border-color: var(--gold); }
   .day-cell.birthday .tag{ background: var(--wine); color:#fff; }
   .day-cell.birthday .num{ color: var(--wine); font-weight:700; }
@@ -490,17 +492,28 @@
 
 const events = {
   "2026-12-19": { tag:"✈️", label:"Chegada em Barcelona", type:"travel" },
-  "2026-12-20": { tag:"🎄", label:"Mercados de Natal", type:"holiday" },
+  "2026-12-20": { tag:"🎄", label:"Feirinhas de Natal", type:"holiday", roteiro:"d1220" },
+  "2026-12-21": { tag:"📍", label:"Casa Batlló", type:"outing", roteiro:"d1221" },
+  "2026-12-22": { tag:"🎄", label:"Feirinha de Barceloneta", type:"holiday", roteiro:"d1222" },
+  "2026-12-23": { tag:"📍", label:"Plaça Catalunya", type:"outing" },
   "2026-12-24": { tag:"🎄", label:"Ceia de Natal", type:"holiday" },
-  "2026-12-25": { tag:"🎄", label:"Natal", type:"holiday" },
-  "2026-12-27": { tag:"🎄", label:"Casa Seat Magic Days", type:"holiday" },
-  "2026-12-31": { tag:"🥂", label:"Jantar de Ano Novo", type:"holiday" },
+  "2026-12-25": { tag:"🎄", label:"Natal", type:"holiday", roteiro:"d1225" },
+  "2026-12-26": { tag:"📍", label:"Llums de Sant Pau", type:"outing", roteiro:"d1226" },
+  "2026-12-27": { tag:"🎄", label:"Casa Seat Magic Days", type:"holiday", roteiro:"d1227" },
+  "2026-12-28": { tag:"📍", label:"Gràcia", type:"outing", roteiro:"d1228" },
+  "2026-12-29": { tag:"📍", label:"Eixample + Fira de Reis", type:"outing", roteiro:"d1229" },
+  "2026-12-30": { tag:"📍", label:"Bairro Gótico", type:"outing" },
+  "2026-12-31": { tag:"🥂", label:"Ano Novo", type:"holiday", roteiro:"d1231" },
 
-  "2027-01-06": { tag:"👑", label:"Día de Reyes", type:"holiday" },
+  "2027-01-02": { tag:"🚆", label:"Girona", type:"trip" },
+  "2027-01-03": { tag:"📍", label:"Praia + Maremagnum", type:"outing", roteiro:"d0103" },
+  "2027-01-05": { tag:"👑", label:"Cavalcada de Reis", type:"holiday" },
+  "2027-01-06": { tag:"👑", label:"Día de Reyes", type:"holiday", roteiro:"d0106" },
+  "2027-01-07": { tag:"🛍", label:"La Maquinista — rebajas", type:"outing" },
   "2027-01-09": { tag:"🇵🇹", label:"Lisboa", type:"travel", roteiro:"lisboa1" },
   "2027-01-10": { tag:"🇵🇹", label:"Lisboa", type:"travel", roteiro:"fatima" },
   "2027-01-11": { tag:"🇵🇹", label:"Lisboa", type:"travel", roteiro:"lisboa3" },
-  "2027-01-16": { tag:"🚆", label:"Sitges ou Girona", type:"trip" },
+  "2027-01-16": { tag:"🚆", label:"Sitges", type:"trip" },
   "2027-01-22": { tag:"🇮🇹", label:"Florença", type:"travel", roteiro:"floren1" },
   "2027-01-23": { tag:"🇮🇹🎂", label:"Florença — aniversário", type:"birthday", roteiro:"floren2" },
   "2027-01-24": { tag:"🇮🇹", label:"Florença", type:"travel", roteiro:"floren3" },
@@ -509,6 +522,103 @@ const events = {
 };
 
 const roteiros = {
+  "d1220": {
+    title: "Dia das feirinhas de Natal",
+    date: "20 de dezembro · domingo",
+    html: `<ul class="roteiro-list">
+      <li>Café da manhã em casa</li>
+      <li>Feirinha da Sagrada Família</li>
+      <li>Almoço em casa</li>
+      <li>Noite — Feirinha da Catedral</li>
+      <li>Jantar: pizza na pizzaria embaixo de casa ou Tino</li>
+    </ul>`
+  },
+  "d1221": {
+    title: "Casa Batlló + 248 Colmado",
+    date: "21 de dezembro · segunda",
+    html: `<ul class="roteiro-list">
+      <li>Noite — Loja 248 Colmado</li>
+      <li>18h30–21h30 — Passeio na Casa Batlló</li>
+      <li>Jantar: comida espanhola (Casa Antonio ou Bar Paris)</li>
+    </ul>
+    <div class="note">Casa Batlló: cerca de 3 minutos por passagem.</div>`
+  },
+  "d1222": {
+    title: "Feirinha de Barceloneta",
+    date: "22 de dezembro · terça",
+    html: `<ul class="roteiro-list">
+      <li>Noite — Passeio na feirinha de Barceloneta</li>
+      <li>Roda gigante</li>
+    </ul>`
+  },
+  "d1225": {
+    title: "Natal",
+    date: "25 de dezembro · sexta",
+    html: `<ul class="roteiro-list">
+      <li>Fazer bolachas de Natal</li>
+      <li>Ver filme de Natal</li>
+    </ul>`
+  },
+  "d1226": {
+    title: "Llums de Sant Pau",
+    date: "26 de dezembro · sábado",
+    html: `<ul class="roteiro-list">
+      <li>Passeio nas Llums de Sant Pau</li>
+    </ul>
+    <div class="note">Lembrar de comprar as entradas antes.</div>`
+  },
+  "d1227": {
+    title: "Casa Seat Magic Days",
+    date: "27 de dezembro · domingo",
+    html: `<ul class="roteiro-list">
+      <li>Café da manhã no Dulce María</li>
+      <li>13h00 — Casa Seat</li>
+      <li>Westfield Glòries (talvez)</li>
+    </ul>
+    <div class="note">Verificar se o Dulce María abre no domingo.</div>`
+  },
+  "d1228": {
+    title: "Passeio por Gràcia",
+    date: "28 de dezembro · segunda",
+    html: `<ul class="roteiro-list">
+      <li>Passeio pelo bairro de Gràcia</li>
+      <li>Café no Candela Canela</li>
+    </ul>`
+  },
+  "d1229": {
+    title: "Eixample + Fira de Reis",
+    date: "29 de dezembro · terça",
+    html: `<ul class="roteiro-list">
+      <li>Passeio pelo Eixample</li>
+      <li>Fira de Reis</li>
+    </ul>`
+  },
+  "d1231": {
+    title: "Último dia do ano",
+    date: "31 de dezembro · quinta",
+    html: `<ul class="roteiro-list">
+      <li>Westfield Glòries</li>
+      <li>Jantar de Ano Novo</li>
+    </ul>`
+  },
+  "d0103": {
+    title: "Praia, porto e Maremagnum",
+    date: "03 de janeiro · domingo",
+    html: `<ul class="roteiro-list">
+      <li>Café da manhã no A Vol A Vol</li>
+      <li>Passeio na praia</li>
+      <li>Porto</li>
+      <li>Maremagnum</li>
+    </ul>`
+  },
+  "d0106": {
+    title: "Día de Reyes",
+    date: "06 de janeiro · quarta (feriado)",
+    html: `<ul class="roteiro-list">
+      <li>Dia de comer tortell de Reis</li>
+      <li>Opções de passeio: Poble Espanyol, Montjuïc ou Tibidabo</li>
+    </ul>`
+  },
   "lisboa1": {
     title: "Primeiro dia em Lisboa",
     date: "09 de janeiro · sábado",
@@ -617,6 +727,8 @@ const roteiros = {
 const legendItems = [
   { tag:"✈️", label:"viagem" },
   { tag:"🚆", label:"day trip" },
+  { tag:"📍", label:"passeio em Barcelona" },
+  { tag:"🛍", label:"compras" },
   { tag:"🎄", label:"natal / feriado" },
   { tag:"👑", label:"reis" },
   { tag:"🥂", label:"ano novo" },
